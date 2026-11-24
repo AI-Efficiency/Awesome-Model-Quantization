@@ -1929,6 +1929,7 @@ All paper titles and links are kept in this README. Published work is grouped by
 ### 2014
 
 - [[arXiv](https://arxiv.org/abs/1412.6115)] Compressing Deep Convolutional Networks using Vector Quantization
+- [Mode VC LLM Inference Cost Calculator](https://modevc.com/tools/llm-inference-calculator) - Free browser-side LLM token unit economics, prompt caching, and gross margin calculator across 8 frontier and open-weights models.
 
 ## Books
 
