@@ -1968,6 +1968,7 @@ Tools are grouped by role. Supported formats and hardware vary by version; see e
 | [BitNet](https://github.com/microsoft/BitNet) | Inference framework for supported native low-bit BitNet models. | [![GitHub stars](https://img.shields.io/github/stars/microsoft/BitNet?style=flat&label=stars&color=555)](https://github.com/microsoft/BitNet) |
 | [FINN](https://github.com/Xilinx/finn) | Dataflow compilation for quantized neural networks on FPGAs. | [![GitHub stars](https://img.shields.io/github/stars/Xilinx/finn?style=flat&label=stars&color=555)](https://github.com/Xilinx/finn) |
 | [ncnn](https://github.com/Tencent/ncnn) | Mobile neural network inference, including INT8 deployment. | [![GitHub stars](https://img.shields.io/github/stars/Tencent/ncnn?style=flat&label=stars&color=555)](https://github.com/Tencent/ncnn) |
+| [Destiny Verify](https://github.com/karany97/destiny) | Offline GGUF header and tensor-quantization inspector (`gguf`) plus Apple Silicon M1-M4 unified memory and KV-cache quantization sizing CLI (`Q3_K_S`-`FP16`, `q8_0`/`q4_0`). | [![GitHub stars](https://img.shields.io/github/stars/karany97/destiny?style=flat&label=stars&color=555)](https://github.com/karany97/destiny) |
 
 ### Paper collections
 
