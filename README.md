@@ -1407,6 +1407,7 @@ All paper titles and links are kept in this README. Published work is grouped by
 - [[EMNLP Findings](https://aclanthology.org/2024.findings-emnlp.935/)] How Does Quantization Affect Multilingual LLMs?
 - [[EMNLP Findings](https://aclanthology.org/2024.findings-emnlp.570/)] MobileQuant: Mobile-friendly Quantization for On-device Language Models
 - [[EMNLP Findings](https://aclanthology.org/2024.findings-emnlp.811/)] QEFT: Quantization for Efficient Fine-Tuning of LLMs
+- [[EMNLP Findings](https://aclanthology.org/2024.findings-emnlp.988/)] When Compression Meets Model Compression: Memory-Efficient Double Compression for Large Language Models
 - [[EMNLP Industry](https://aclanthology.org/2024.emnlp-industry.12/)] LLMC: Benchmarking Large Language Model Quantization with a Versatile Compression Toolkit [[code](https://github.com/ModelTC/LightCompress)] [![GitHub stars](https://img.shields.io/github/stars/ModelTC/LightCompress?style=social)](https://github.com/ModelTC/LightCompress)
 - [[NeurIPS](https://nips.cc/virtual/2024/poster/93620)] BiDM: Pushing the Limit of Quantization for Diffusion Models
 - [[NeurIPS](https://neurips.cc/virtual/2024/poster/93008)] Binarized Diffusion Model for Image Super-Resolution [[code](https://github.com/zhengchen1999/BI-DiffSR)] [![GitHub stars](https://img.shields.io/github/stars/zhengchen1999/BI-DiffSR?style=social)](https://github.com/zhengchen1999/BI-DiffSR)
@@ -1439,6 +1440,7 @@ All paper titles and links are kept in this README. Published work is grouped by
 - [[arXiv](https://arxiv.org/abs/2402.17985)] FlattenQuant: Breaking Through the Inference Compute-bound for Large Language Models with Per-tensor Quantization
 - [[arXiv](https://arxiv.org/abs/2402.15319)] GPTVQ: The Blessing of Dimensionality for LLM Quantization [[code](https://github.com/qualcomm-ai-research/gptvq)] [![GitHub stars](https://img.shields.io/github/stars/qualcomm-ai-research/gptvq?style=social)](https://github.com/qualcomm-ai-research/gptvq)
 - [[arXiv](https://arxiv.org/abs/2403.01241)] IntactKV: Improving Large Language Model Quantization by Keeping Pivot Tokens Intact
+- [[arXiv](https://arxiv.org/abs/2403.01384)] On the Compressibility of Quantized Large Language Models
 - [[arXiv](https://arxiv.org/abs/2402.11295)] OneBit: Towards Extremely Low-bit Large Language Models
 - [[arXiv](https://arxiv.org/abs/2402.05628)] RepQuant: Towards Accurate Post-Training Quantization of Large Transformer Models via Scale Reparameterization
 - [[arXiv](https://arxiv.org/abs/2402.17764)] The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits [[code](https://github.com/microsoft/BitNet)] [![GitHub stars](https://img.shields.io/github/stars/microsoft/BitNet?style=social)](https://github.com/microsoft/BitNet)
