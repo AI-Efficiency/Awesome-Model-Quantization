@@ -1956,6 +1956,7 @@ Tools are grouped by role. Supported formats and hardware vary by version; see e
 | [AIMET](https://github.com/qualcomm/aimet) | Post-training and quantization-aware model optimization. | [![GitHub stars](https://img.shields.io/github/stars/qualcomm/aimet?style=flat&label=stars&color=555)](https://github.com/qualcomm/aimet) |
 | [Brevitas](https://github.com/Xilinx/brevitas) | PyTorch quantization-aware training with configurable quantizers and hardware export. | [![GitHub stars](https://img.shields.io/github/stars/Xilinx/brevitas?style=flat&label=stars&color=555)](https://github.com/Xilinx/brevitas) |
 
+'- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.'
 ### Inference and hardware
 
 | Project | Purpose | Stars |
