@@ -1968,6 +1968,7 @@ Tools are grouped by role. Supported formats and hardware vary by version; see e
 | [BitNet](https://github.com/microsoft/BitNet) | Inference framework for supported native low-bit BitNet models. | [![GitHub stars](https://img.shields.io/github/stars/microsoft/BitNet?style=flat&label=stars&color=555)](https://github.com/microsoft/BitNet) |
 | [FINN](https://github.com/Xilinx/finn) | Dataflow compilation for quantized neural networks on FPGAs. | [![GitHub stars](https://img.shields.io/github/stars/Xilinx/finn?style=flat&label=stars&color=555)](https://github.com/Xilinx/finn) |
 | [ncnn](https://github.com/Tencent/ncnn) | Mobile neural network inference, including INT8 deployment. | [![GitHub stars](https://img.shields.io/github/stars/Tencent/ncnn?style=flat&label=stars&color=555)](https://github.com/Tencent/ncnn) |
+| [llm-memory-requirements](https://github.com/DanielChernov7/llm-memory-requirements) | Open-source VRAM and RAM sizing tables and browser calculator for quantized local LLMs across Q4, Q5, Q8, and FP16 precision. | [![GitHub stars](https://img.shields.io/github/stars/DanielChernov7/llm-memory-requirements?style=flat&label=stars&color=555)](https://github.com/DanielChernov7/llm-memory-requirements) |
 
 ### Paper collections
 
