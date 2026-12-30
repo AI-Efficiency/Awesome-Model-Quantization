@@ -1968,6 +1968,7 @@ Tools are grouped by role. Supported formats and hardware vary by version; see e
 | [BitNet](https://github.com/microsoft/BitNet) | Inference framework for supported native low-bit BitNet models. | [![GitHub stars](https://img.shields.io/github/stars/microsoft/BitNet?style=flat&label=stars&color=555)](https://github.com/microsoft/BitNet) |
 | [FINN](https://github.com/Xilinx/finn) | Dataflow compilation for quantized neural networks on FPGAs. | [![GitHub stars](https://img.shields.io/github/stars/Xilinx/finn?style=flat&label=stars&color=555)](https://github.com/Xilinx/finn) |
 | [ncnn](https://github.com/Tencent/ncnn) | Mobile neural network inference, including INT8 deployment. | [![GitHub stars](https://img.shields.io/github/stars/Tencent/ncnn?style=flat&label=stars&color=555)](https://github.com/Tencent/ncnn) |
+| [w4a16-triton](https://github.com/SCDO-MEL/triton-w4a16-decode) | Python/Triton INT4 weight-only LLM decode kernels with fused AWQ scaling. | [![GitHub stars](https://img.shields.io/github/stars/SCDO-MEL/triton-w4a16-decode?style=flat&label=stars&color=555)](https://github.com/SCDO-MEL/triton-w4a16-decode) |
 
 ### Paper collections
 
